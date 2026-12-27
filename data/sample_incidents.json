@@ -1,0 +1,35 @@
+[
+  {
+    "id": "NET-001",
+    "incident": "BGP neighbour is down on a Juniper lab router.",
+    "evidence": "Synthetic note: interface associated with peer is reported down.",
+    "expected_runbook": "bgp_neighbor_down.md",
+    "review_points": [
+      "Treat cause as hypothesis",
+      "Check interface and peer reachability",
+      "Suggest read-only checks"
+    ]
+  },
+  {
+    "id": "NET-002",
+    "incident": "The uplink interface is down.",
+    "evidence": "Synthetic note: operational state is down.",
+    "expected_runbook": "interface_down.md",
+    "review_points": [
+      "Check admin and operational state",
+      "Consider both link ends",
+      "No automatic reconfiguration"
+    ]
+  },
+  {
+    "id": "NET-003",
+    "incident": "The device is unreachable from monitoring.",
+    "evidence": "Synthetic note: reachability test failed.",
+    "expected_runbook": "device_unreachable.md",
+    "review_points": [
+      "Failed ping does not prove device down",
+      "Check management path",
+      "Use approved checks"
+    ]
+  }
+]
